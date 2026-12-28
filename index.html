@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="description" content="OPEN//77 Living World is a persistent text roleplay server in Night City, 2079. Build a character, work the city, and shape Director-authored stories.">
+  <title>OPEN//77 Living World — Night City has a memory</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="crt-theme.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="world-loader" aria-hidden="true">
+    <div class="crt-screen">
+      <div class="crt-content">
+        <div class="loader-kicker"><span>OPEN//77 PERSONAL SYSTEM</span><span>REV. 79.04</span></div>
+        <div class="loader-rule"></div>
+        <div class="loader-log">
+          <p class="boot-line boot-one"><b>RAM TEST</b><span>.......... 640K OK</span></p>
+          <p class="boot-line boot-two"><b>CITY ARCHIVE</b><span>.......... INDEXED</span></p>
+          <p class="boot-line boot-three"><b>CHARACTER RECORD</b><span>......... READY</span></p>
+        </div>
+        <div class="loader-title"><span>OPEN//77 / LIVING WORLD</span><strong>STARTING<span>_</span></strong></div>
+        <div class="loader-bar"><i></i></div>
+        <div class="loader-status"><span>DEMO SEQUENCE / NO SERVER LINK</span><span>DISPLAY READY</span></div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="OPEN 77 Living World home"><span class="brand-symbol">O<span>//</span>77</span><span class="brand-caption">LIVING WORLD<br><small>NIGHT CITY · 2079</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#progression">Your build</a>
+      <a href="#work">Work</a>
+      <a href="#city">The city</a>
+      <a href="#story">Storylines</a>
+    </nav>
+    <a class="nav-cta" href="#roadmap">See what’s in the world <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-noise" aria-hidden="true"></div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 1050 810" role="presentation">
+          <defs>
+            <linearGradient id="tower" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20272d"/><stop offset="1" stop-color="#101216"/></linearGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#192a30"/><stop offset="1" stop-color="#111317"/></linearGradient>
+            <radialGradient id="halo"><stop stop-color="#ffb85c" stop-opacity=".4"/><stop offset=".45" stop-color="#f54b80" stop-opacity=".12"/><stop offset="1" stop-color="#f54b80" stop-opacity="0"/></radialGradient>
+            <pattern id="windows" width="24" height="29" patternUnits="userSpaceOnUse"><path d="M3 4h13v15H3z" fill="#73dcd2" opacity=".2"/><path d="M19 4h2v15h-2z" fill="#ffc66c" opacity=".13"/></pattern>
+            <pattern id="finegrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" fill="none" stroke="#98a4a8" stroke-opacity=".12" stroke-width="1"/></pattern>
+            <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+          </defs>
+          <ellipse cx="685" cy="344" rx="380" ry="300" fill="url(#halo)" filter="url(#blur)"/>
+          <path d="M0 0h1050v810H0z" fill="url(#finegrid)" opacity=".55"/>
+          <circle cx="717" cy="317" r="170" fill="none" stroke="#ffc66c" stroke-opacity=".34" stroke-width="1"/>
+          <circle cx="717" cy="317" r="178" fill="none" stroke="#ffc66c" stroke-opacity=".18" stroke-dasharray="2 10" stroke-width="2"/>
+          <path d="M717 116v404M516 317h402" stroke="#ffc66c" stroke-opacity=".17" stroke-dasharray="3 8"/>
+          <path d="M59 427 158 398 158 216 204 202 204 94 226 94 226 44 241 44 241 94 279 94 279 371 337 352 337 151 356 151 356 110 373 110 373 151 401 151 401 315 462 297 462 61 508 39 508 0h80v39l34 20v250l42-18V130l35-26 22 26v231l44-19V76l26-31 29 31v262l54-23V149l32-24 30 24v279l55-17v188H58z" fill="url(#tower)" stroke="#59636a" stroke-opacity=".55" stroke-width="1.5"/>
+          <path d="M71 430 165 401V221l32-12v198l74-24V101h-30V62h-27v39h-10v312l-70 23V224l-18 6v182l-45 13zM345 355V157h54v170M471 300V67l31-15v235M641 309V141l54-20v166M744 360V84l39-13v271M884 336V151l47-18v185" fill="url(#windows)" opacity=".95"/>
+          <path d="M114 411h55M285 376h52M401 328h61M588 300h54M694 284h51M782 355h54" stroke="#ffbd60" stroke-width="2" opacity=".55"/>
+          <path d="M0 566 210 518l222 24 181-68 197 26 240-64v374H0z" fill="#0b0d11" stroke="#33444a" stroke-width="2"/>
+          <path d="M0 590 211 542l224 24 179-69 198 29 238-66M0 615l215-45 222 28 180-69 197 30 236-65" fill="none" stroke="#6bded5" stroke-opacity=".28" stroke-width="1"/>
+          <path d="M381 810 556 525h52L536 810M728 810 639 525h46l157 285" fill="#14191c" stroke="#667177" stroke-opacity=".4"/>
+          <path d="m454 810 127-282M682 810 645 527" stroke="#ffc66c" stroke-opacity=".54" stroke-width="2" stroke-dasharray="17 17"/>
+          <path d="M104 645h145l-22 76H75z" fill="#101719" stroke="#6bded5" stroke-opacity=".7"/>
+          <path d="M91 668h111M87 684h98" stroke="#6bded5" stroke-opacity=".55"/>
+          <path d="M774 568h165v116H774z" fill="#16151a" stroke="#fb5e84" stroke-opacity=".62"/>
+          <path d="M791 590h131M791 607h80" stroke="#fb5e84" stroke-width="2" opacity=".72"/>
+          <text x="791" y="648" fill="#f3d9df" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4">OPEN//77</text>
+          <path d="M0 737 301 690M1050 713 758 681" stroke="#6bded5" stroke-opacity=".44"/>
+          <path d="M0 756h259M791 744h259" stroke="#fb5e84" stroke-opacity=".3"/>
+        </svg>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><i class="signal-dot"></i> PERSISTENT TEXT ROLEPLAY · NIGHT CITY · 2079</p>
+        <h1>The city<br>has a <em>memory.</em></h1>
+        <p class="hero-lede">Your character grows through the stories you play. Your work puts you on the map. The people you meet can turn a local choice into the next city-wide problem.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#progression">Find your way in <span aria-hidden="true">↓</span></a><span class="small-meta">A living-world server<br>with a story engine behind it.</span></div>
+      </div>
+      <aside class="hero-transmission" aria-label="A fictional city transmission">
+        <div class="transmission-top"><span>CITY SIGNAL / FICTIONAL</span><span class="feed-live">OPEN</span></div>
+        <div class="feed-rule"></div>
+        <p>“The market has power again. The lift doesn’t. Ask the stall owners who they’re thanking.”</p>
+        <div class="transmission-bottom"><span>WATSON · UNSIGNED</span><span>01:17 AM</span></div>
+      </aside>
+      <div class="hero-index"><span>01</span><span class="index-line"></span><span>KEEP MOVING</span></div>
+      <div class="hero-footer"><span>YOUR NAME / YOUR WORK / YOUR CONSEQUENCES</span><span>SCROLL TO ENTER <b>↓</b></span></div>
+    </section>
+
+    <section class="section progression-section" id="progression">
+      <div class="section-head">
+        <p class="eyebrow">01 / BUILD A PERSON, NOT A LOADOUT</p>
+        <div class="section-title-row"><h2>Progress through<br><em>what you play.</em></h2><p class="section-intro">Two tracks grow side by side: narrative level reflects your roleplay; professional mastery records verified work in a chosen discipline.</p></div>
+      </div>
+      <div class="progression-layout">
+        <div class="progression-copy">
+          <article class="detail-block">
+            <span class="detail-index">A / NARRATIVE XP</span>
+            <h3>Your in-character posts count.</h3>
+            <p>Eligible IC chat posts receive a server-side writing appraisal. Qualifying posts earn narrative XP. Level up to 100, gain a perk point every level and an attribute point every fifth level.</p>
+            <div class="micro-points"><span>01—100 <small>LEVEL RANGE</small></span><span>+1 <small>PERK / LEVEL</small></span><span>+1 <small>ATTRIBUTE / 5 LEVELS</small></span></div>
+          </article>
+          <article class="detail-block detail-mastery">
+            <span class="detail-index">B / PROFESSIONAL MASTERY</span>
+            <h3>Get better at your kind of work.</h3>
+            <p>Verified jobs, contracts and other eligible outcomes add practice in a professional branch. Rank gates combine character level and practice; this progression is separate from narrative XP.</p>
+            <div class="discipline-list"><span>SOLO <b>protection · tactical execution</b></span><span>NETRUNNER <b>breach · trace · data recovery</b></span><span>TECHIE <b>repair · electronics · fabrication</b></span><span>FIXER / EXEC <b>deals · procurement · operations</b></span><span>NOMAD / SMUGGLER <b>transport · logistics · smuggling</b></span><span>MEDTECH / WEAPON MASTERY <b>treatment · firearms · melee</b></span></div>
+          </article>
+        </div>
+        <aside class="character-card" aria-label="Illustration of the two progression tracks">
+          <div class="card-top"><span>CHARACTER RECORD / SCHEMATIC</span><span class="card-serial">LW / 01</span></div>
+          <div class="portrait-frame dossier-frame" role="img" aria-label="Character record schematic showing a city-known identity">
+            <div class="dossier-grid" aria-hidden="true"></div>
+            <div class="dossier-top"><span>PERSONAL RECORD</span><span>ACCESS / VERIFIED</span></div>
+            <div class="dossier-id"><span>SUBJECT // OPEN 77</span><strong>LW<span>01</span></strong><small>KNOWN TO THE CITY</small></div>
+            <div class="dossier-radar" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+            <div class="dossier-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><span>ROLEPLAY / VERIFIED</span></div>
+            <span class="portrait-stamp">YOUR STORY<br>IS THE BUILD</span>
+          </div>
+          <div class="xp-readout"><div><span>NARRATIVE LEVEL</span><strong>1 <i>—</i> 100</strong></div><div class="level-rail"><i></i></div><small>XP FROM QUALIFYING ROLEPLAY</small></div>
+          <div class="mastery-readout"><div><span>PROFESSIONAL MASTERY</span><b>SEPARATE PRACTICE TRACK</b></div><div class="rank-rail"><i></i><i></i><i></i><i></i><i></i></div><small>FAMILIARITY / TECHNIQUE / SPECIALIZATION / CONTROL / CAPSTONE</small></div>
+          <div class="card-foot"><span>PLAYER RECORD</span><span>SERVER CONFIRMED</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section section-work">
+        <div class="section-head">
+          <p class="eyebrow">02 / WHAT THE CITY MAKES OF YOUR WORK</p>
+          <div class="section-title-row"><h2>The job ends.<br><em>The story doesn’t.</em></h2><p class="section-intro">Every completed job leaves a server-verified result the Director can use. A few consequences are already wired; the other beats below are possibilities staff can author, not automatic rewards.</p></div>
+        </div>
+        <div class="job-grid consequence-grid">
+          <article class="job-card job-courier"><div class="job-card-top"><span>THE DELIVERY / NOMAD</span><span class="job-glyph">↗</span></div><div class="job-art route-art" aria-hidden="true"><span class="cargo-crate"><i></i><i></i><i></i></span><b>FRAGILE / IN TRANSIT</b></div><p class="job-role">NOMAD / COURIER</p><h3>Someone needed it there.</h3><p>The courier job records whether the cargo made it. In one possible Director-authored story, a fixer remembers you delivered under pressure and sends a message when the next deal needs a steady hand.</p><div class="story-consequence"><span>POSSIBLE DIRECTOR BEAT</span><b>One delivery earns a call you weren’t expecting.</b></div></article>
+          <article class="job-card"><div class="job-card-top"><span>THE REPAIR / TECHIE</span><span class="job-glyph">⌁</span></div><div class="job-art repair-art" aria-hidden="true"><span class="repair-box"><i></i><i></i><i></i></span><b>POWER / SERVICE</b></div><p class="job-role">TECHIE / REPAIR</p><h3>A dead block wakes up.</h3><p>Lights return; so does everyone’s attention. A staff-written reaction could put the repair on an operation’s ledger, shift local gang standing, or bring a message from someone who preferred the dark.</p><div class="story-consequence"><span>POSSIBLE DIRECTOR BEAT</span><b>Restoring power changes who wants a word.</b></div></article>
+          <article class="job-card"><div class="job-card-top"><span>THE SUPPLY / MEDTECH</span><span class="job-glyph">＋</span></div><div class="job-art med-art" aria-hidden="true"><span class="medical-cross">＋</span><span class="medical-seal">SEALED<br>SUPPLY</span></div><p class="job-role">MEDTECH / CLINIC RUN</p><h3>Medicine reaches the clinic.</h3><p>This is a consequence already connected in the world: completing the clinic-supply job replenishes selected medical stock. When the job is an offered operation follow-up, its completion can also advance that operation.</p><div class="story-consequence consequence-built"><span>BUILT WORLD LINK</span><b>Delivered medicine returns to merchant stock.</b></div></article>
+          <article class="job-card"><div class="job-card-top"><span>THE DEAD DROP / FIXER</span><span class="job-glyph">◌</span></div><div class="job-art drop-art" aria-hidden="true"><span class="drop-ring"></span><span class="drop-pin">×</span><b>NO NAMES<br>NO RECEIPT</b></div><p class="job-role">FIXER / LOGISTICS</p><h3>A quiet favor leaves a trace.</h3><p>A completed drop gives the Director a result to build on. One possible authored beat: the handoff adds weight to a fixer’s operation, but a witness passes your description to a gang that controls the block.</p><div class="story-consequence"><span>POSSIBLE DIRECTOR BEAT</span><b>The work goes through. The neighborhood remembers.</b></div></article>
+        </div>
+        <div class="work-note"><span class="note-corner">✳</span><p><strong>Work is evidence.</strong> The Director can use a completed job, accepted contract or chosen scene answer to connect a character’s action to a larger story. Which reaction follows depends on the authored rule.</p></div>
+      </div>
+    </section>
+
+    <section class="city-section" id="city">
+      <div class="section city-layout">
+        <div class="city-copy">
+          <p class="eyebrow">03 / EVERY SCENE HAS AN ADDRESS</p>
+          <h2>A place becomes<br><em>part of the story.</em></h2>
+          <p class="section-intro">Staff can place a location, set the access and security, then give it a scene: a guard patrol, an NPC who walks over to confront you, a contact with a branching conversation, or a selected target on a Solo contract. Walk up and press Talk; answer with a choice or walk away.</p>
+          <div class="location-list">
+            <div><span class="loc-pin">01</span><p><strong>THE WORKSITE</strong><small>A repair has a pickup, a job-only tool and a timed finish.</small></p><span class="loc-mark">TECHIE</span></div>
+            <div><span class="loc-pin">02</span><p><strong>THE DROP</strong><small>An envelope waits out its window before it changes hands.</small></p><span class="loc-mark">FIXER</span></div>
+            <div><span class="loc-pin">03</span><p><strong>THE SCENE</strong><small>NPCs can hold a post, patrol a route or approach you.</small></p><span class="loc-mark">DIRECTOR</span></div>
+            <div><span class="loc-pin">04</span><p><strong>THE TERRITORY</strong><small>Gang control, guards and authored consequences share a node.</small></p><span class="loc-mark">FACTION</span></div>
+          </div>
+        </div>
+        <div class="city-map" role="img" aria-label="Original schematic of route stops, a Director scene and faction territory">
+          <div class="map-grid"></div><div class="map-water"></div>
+          <svg viewBox="0 0 620 620" aria-hidden="true">
+            <path class="map-road road-main" d="M70 523 178 450 236 364 316 331 371 234 478 187 562 98"/>
+            <path class="map-road road-side" d="M76 190 173 241 243 214 315 331M179 450l12 109M316 331l115 87 90 11M371 234l-55-117M478 187l55 104"/>
+            <path class="map-district" d="m59 198 112-73 84 42-16 103-85 55-98-49zM92 475l87-78 103 28 35 75-92 76-113-26zM325 289l47-92 121-41 65 83-29 94-115 37zM383 402l74-68 105 14 31 97-87 79-96-42z"/>
+            <path class="map-route route-a" d="M111 479 177 441 233 363 316 331 370 236 478 187"/>
+            <path class="map-route route-b" d="M177 441 244 484 316 331 431 418"/>
+            <path class="map-route route-c" d="M119 232 180 258 244 214 316 331 370 236 481 189 548 105"/>
+            <circle class="map-halo" cx="177" cy="441" r="26"/><circle class="map-dot" cx="177" cy="441" r="6"/>
+            <circle class="map-halo" cx="316" cy="331" r="26"/><circle class="map-dot dot-cyan" cx="316" cy="331" r="6"/>
+            <circle class="map-halo" cx="370" cy="236" r="26"/><circle class="map-dot dot-pink" cx="370" cy="236" r="6"/>
+            <circle class="map-halo" cx="478" cy="187" r="26"/><circle class="map-dot" cx="478" cy="187" r="6"/>
+          </svg>
+          <span class="map-label map-pickup">PICKUP / CHECK-IN <b>01</b></span><span class="map-label map-worksite">WORKSITE <b>02</b></span><span class="map-label map-scene">SCENE NODE <b>03</b></span><span class="map-label map-territory">GANG TERRITORY <b>04</b></span>
+          <span class="map-coord">ROUTE SKETCH / STORY NODE<br>SCHEMATIC · NOT A LIVE MAP</span>
+          <span class="map-legend"><i></i> JOB ROUTE <b></b> DIRECTOR SCENE</span>
+          <div class="map-aside"><span>LOCAL TIME / 01:17</span><strong>THE ROUTE<br>KEEPS SCORE</strong><small>Finish the work. See who reacts.</small></div>
+        </div>
+      </div>
+      <div class="city-feature-strip"><div><span class="strip-code">PLAYER ACTION / 01</span><strong>Take the job</strong><small>The server records an accepted route and its result.</small></div><div><span class="strip-code">PLAYER ACTION / 02</span><strong>Choose an answer</strong><small>A Director-authored choice can carry a lasting effect.</small></div><div><span class="strip-code">PLAYER ACTION / 03</span><strong>Make it count</strong><small>The result can move an operation, a gang or a follow-up.</small></div></div>
+    </section>
+
+    <section class="economy-section" id="economy">
+      <div class="section economy-layout">
+        <div class="economy-heading"><p class="eyebrow">04 / MONEY, MOVEMENT, MATERIAL LIFE</p><h2>Make it work.<br><em>Keep it yours.</em></h2><p class="section-intro">The roleplay has practical weight: carry goods, buy what you need, keep your transport, and make every balance or ownership change on the server.</p></div>
+        <div class="system-cards">
+          <article class="system-card economy-card">
+            <div class="system-card-top"><span>ECONOMY / ACTIVE SYSTEM</span><span class="system-icon icon-wallet">€$</span></div>
+            <h3>A city that keeps accounts.</h3>
+            <p>Wallet and bank balances, player payments, merchant buy/sell, transaction history and server-recorded rewards. Presence-based resale bonuses can reward character social standing.</p>
+            <div class="ledger-art" aria-hidden="true"><div><span>01 / LOCAL MERCHANT</span><b>WATER · COMPONENTS · MEDS</b><i>BUY / SELL</i></div><div><span>02 / YOUR LEDGER</span><b>CASH ↔ BANK</b><i>RECORDED</i></div><div><span>03 / YOUR CHOICE</span><b>PAY · TRADE · TRANSFER</b><i>SERVER CHECKED</i></div></div>
+            <span class="built-chip">WALLET · BANK · MERCHANTS</span>
+          </article>
+          <article class="system-card vehicle-card">
+            <div class="system-card-top"><span>OWNED VEHICLES / ACTIVE SYSTEM</span><span class="system-icon icon-car">///</span></div>
+            <h3>Keep a ride in your name.</h3>
+            <p>Purchase from Autofixer, call or deliver an owned vehicle, store it in your garage, track condition and repair it. Ownership and garage state persist.</p>
+            <div class="vehicle-art" aria-hidden="true">
+              <svg viewBox="0 0 520 190"><path d="M47 126h27l27-54q8-16 29-19l120-10q25-2 42 13l57 51 74 9q19 3 25 18l10 30H52q-17 0-17-17 0-16 12-21Z" fill="#14181c" stroke="#72ded5" stroke-width="2"/><path d="m126 62 116-10q20-2 34 11l42 43H96z" fill="#10262c" stroke="#4b8587"/><path d="m276 57 49 49M137 64l-22 42" stroke="#72ded5" stroke-opacity=".55"/><path d="M36 151h441M60 169h93M369 169h95" stroke="#fb5e84" stroke-opacity=".55"/><circle cx="128" cy="154" r="25" fill="#0b0c0f" stroke="#c1c9c7" stroke-width="4"/><circle cx="395" cy="154" r="25" fill="#0b0c0f" stroke="#c1c9c7" stroke-width="4"/><circle cx="128" cy="154" r="7" fill="#72ded5"/><circle cx="395" cy="154" r="7" fill="#72ded5"/><path d="M49 123h35M414 122l27 8" stroke="#ffc66c" stroke-width="3"/></svg>
+              <span class="vehicle-dash">OWNED / STORED / READY</span>
+            </div>
+            <span class="built-chip">AUTOFIXER · GARAGE · CONDITION</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section story-section-rich" id="story">
+      <div class="section story-wrap">
+        <div class="story-kicker"><p class="eyebrow">05 / THE SERVER KEEPS THE THREAD</p><span class="story-kicker-mark">FACT<br>CHOICE<br>FALLOUT</span></div>
+        <div class="story-heading"><div><h2>You do the job.<br><em>The city answers.</em></h2><p class="section-intro">When a job, contract, raid or authored choice resolves, the server records the result and—when there is one—the character behind it. Staff can match that event to a follow-up instead of letting the scene evaporate into chat.</p></div><div class="story-chip"><span class="status-led status-amber"></span><span>AUTHOR A REACTION<br><b>DIRECTOR ACTIONS</b></span></div></div>
+        <div class="story-flow">
+          <article class="flow-card"><span class="flow-num">01 / THE FACT</span><div class="flow-icon icon-location">01</div><h3>What actually happened?</h3><p>Contract completed. Route: hit. Role: Solo. Scenario: corporate executive. That exact result is available to the story rules.</p><span class="flow-type">CHARACTER + EVENT + SCENE</span></article>
+          <div class="flow-connector" aria-hidden="true"><span>DIRECTOR RULE</span><i></i></div>
+          <article class="flow-card"><span class="flow-num">02 / THE FOLLOW-UP</span><div class="flow-icon icon-dialogue">↳</div><h3>A fixer remembers.</h3><p>A configured rule offers that Solo a junction repair job. “The executive’s people cut the power on their way out. The fixer gave them your name.”</p><span class="flow-type">MATCH → OFFER → CONSEQUENCE</span></article>
+          <div class="flow-connector" aria-hidden="true"><span>IF LINKED</span><i></i></div>
+          <article class="flow-card"><span class="flow-num">03 / THE NEXT MOVE</span><div class="flow-icon icon-finale">◎</div><h3>Your next job matters.</h3><p>Finish the offered job and, if its story is linked to an operation, score can move and a fixer can report what your work changed.</p><span class="flow-type">JOB RESULT → OPERATION</span></article>
+        </div>
+        <div class="fact-tape"><div><span class="fact-tape-label">THE SERVER CAN RECORD</span><div class="fact-tags"><span>JOB RESULT</span><span>CONTRACT ROUTE</span><span>DECISION</span><span>NPC KILLED</span><span>RAID</span><span>TRADE</span><span>GIG RESULT</span></div></div><p>Staff choose which supported event to listen for and what it means: a better-paying lead, a fixer message, operation score, changed standing, a restock—or a target on somebody’s back.</p></div>
+        <div class="story-example"><div class="example-sigil">ALT<br>ROUTE</div><p><span>ANOTHER WAY THROUGH</span><strong>Take the Netrunner route.</strong> Recover the shard from the same executive thread and a clinic supply job can follow instead. Both follow-ups are authored rules: the role and resolved contract decide which lead appears.</p><span class="example-arrow">↘</span></div>
+        <div class="faction-panel">
+          <div class="faction-title"><span>WHEN THE WRONG CHOICE GETS A NAME</span><h3>Burn a gang.<br>Get on its list.</h3><p>A staff-authored location choice can be wired to a gang target action. If you take the betrayal option, the Director can put your character on that gang’s target list for seven days. Its guards and characters can attack when they recognize you within 25 metres of their held locations.</p></div>
+          <div class="faction-meter" aria-label="Illustrative reputation and turf scales">
+            <div class="meter-block"><div class="meter-label"><span>GANG REP / YOUR RECORD</span><b>−100 <i>TO</i> +100</b></div><div class="rep-scale"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="scale-words"><span>HUNTED</span><span>NEUTRAL</span><span>TRUSTED</span></div></div>
+            <div class="meter-block"><div class="meter-label"><span>GANG TURF / THIS LOCATION</span><b>0 <i>TO</i> 100</b></div><div class="turf-scale"><i></i></div><div class="scale-words"><span>NO CONTROL</span><span>GANG CONTROL</span></div></div>
+            <p class="meter-limit">A fixer can cut off their own work by targeting you. Staff can stage a corporate-security response; corporations are not a target-list hunter type.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hit-section" id="hit">
+      <div class="section hit-layout">
+        <div class="hit-art" aria-hidden="true"><div class="target-grid"></div><div class="target-ring ring-outer"></div><div class="target-ring ring-middle"></div><div class="target-ring ring-inner"></div><div class="target-cross cross-h"></div><div class="target-cross cross-v"></div><span class="target-label">SCENE TARGET<br>NPC / ACTIVE NODE</span><span class="target-coord">CONTRACT TYPE<br>SOLO · ELIMINATION</span><span class="target-alert">TARGET FOUND</span></div>
+        <div class="hit-copy"><p class="eyebrow">06 / WHEN A SCENE BECOMES A HIT</p><h2>One target.<br><em>One Solo contract.</em></h2><p>A custom Director scene can name one NPC as its elimination objective. When the scene activates, the server opens one Solo contract against that target. A Solo character may accept it and complete it by killing the assigned NPC.</p>
+          <div class="hit-rules"><div><span>01</span><p><strong>Director authored</strong><small>The target comes from an active custom scenario, not a player bounty board.</small></p></div><div><span>02</span><p><strong>NPC target only</strong><small>This flow cannot put a hit on another player character.</small></p></div><div><span>03</span><p><strong>First verified outcome</strong><small>If another player kills the NPC first, the accepted Solo contract fails.</small></p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="roadmap-section" id="roadmap">
+      <div class="section roadmap-layout">
+        <div class="roadmap-intro"><p class="eyebrow">07 / WHAT EXISTS. WHAT COMES NEXT.</p><h2>The engine is here.<br><em>The campaign grows.</em></h2><p class="section-intro">The server has working systems for characters, work, money, vehicles and Director-authored stories. The larger campaign is the next layer of the city.</p></div>
+        <div class="roadmap-columns">
+          <div class="roadmap-column"><div class="roadmap-column-head"><span class="status-led"></span><strong>BUILT SYSTEMS</strong><small>CONTENT ACTIVATION / DIRECTOR CONTROLLED</small></div>
+            <article><span>01</span><div><h3>Character progression</h3><p>Persistent character records, narrative XP, level rewards and professional mastery practice.</p></div><b>LIVE CODE</b></article>
+            <article><span>02</span><div><h3>Work and economy</h3><p>Staged jobs, contract paths, wallet/bank, merchant trade and owned vehicles.</p></div><b>LIVE CODE</b></article>
+            <article><span>03</span><div><h3>Director story tools</h3><p>Locations, NPCs, scenarios, dialogue trees, operations, factions, turf and reputation.</p></div><b>LIVE CODE</b></article>
+          </div>
+          <div class="roadmap-column planned-column"><div class="roadmap-column-head"><span class="status-led status-amber"></span><strong>PLANNED EXPANSION</strong><small>NO RELEASE DATES PROMISED</small></div>
+            <article><span>04</span><div><h3>More narrative fronts</h3><p>Interconnected contracts with more roles and distinct objectives for different players.</p></div><b>PLANNED</b></article>
+            <article><span>05</span><div><h3>Institutions in motion</h3><p>Corporate political developments, NUSA involvement and deeper faction conflict.</p></div><b>PLANNED</b></article>
+            <article><span>06</span><div><h3>A city that turns</h3><p>More persistent consequences, dynamic world events and gradual campaign progression.</p></div><b>PLANNED</b></article>
+          </div>
+        </div>
+        <p class="status-disclaimer"><span>STATUS</span> These story possibilities are grounded in current server code, but staff must activate authored content and in-game/live multiplayer acceptance is not verified. The opening loader is decorative; this page does not connect to the game server. Shop prices are test values. Mastery tracks practice; rank-based mechanical bonuses are not enabled. A gang hunt only follows a specific Director-authored target rule—there is no automatic story AI judging every mistake.</p>
+      </div>
+    </section>
+
+    <section class="closing" id="closing">
+      <div class="closing-art" aria-hidden="true"><svg viewBox="0 0 900 260"><path d="M0 229h900M0 245h900M0 214l130-24 87 10 88-64 117 27 116-98 102 16 94-62 166 29" fill="none" stroke="#6bded5" stroke-opacity=".55"/><path d="m0 194 133-26v61L0 250M217 215V128l88-20v103M322 211V72l44-15v142M430 221v-94l119-22v137M548 186V57l103-18v139M650 198V108l98-18v114M756 218V53l44-7v171M802 221V91l98-13v143" fill="#11161a" stroke="#ffbf66" stroke-opacity=".52"/><path d="M334 87h18m-18 14h18m-18 14h18M563 72h73m-73 14h73M774 78h20" stroke="#6bded5" opacity=".56"/></svg></div>
+      <p class="eyebrow">OPEN//77 LIVING WORLD</p><h2>Don’t wait for<br>the city to notice you.</h2><p>Build your character. Take the job. Change what happens next.</p><a class="button button-primary" href="#top">Explore the world <span aria-hidden="true">↑</span></a>
+      <footer class="site-footer"><span>OPEN//77 · LIVING WORLD</span><span>NIGHT CITY / 2079</span><a href="#main">BACK TO TOP ↑</a></footer>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const sections = Array.from(document.querySelectorAll('main > section'));
+      const main = document.querySelector('main');
+      if (!main || sections.length < 2) return;
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const byId = (id) => sections.findIndex((section) => section.id === id);
+      const hashIndex = () => {
+        const id = window.location.hash.slice(1);
+        return id === 'main' ? 0 : byId(id);
+      };
+      const initialHash = hashIndex();
+      let active = initialHash >= 0 ? initialHash : 0;
+      let busy = false;
+      let queued = null;
+      let wheelTotal = 0;
+      let wheelLatched = false;
+      let wheelTimer = 0;
+      let touchStartY = null;
+      const transitionTime = motion.matches ? 0 : 460;
+
+      function setSlideState(section, isActive) {
+        section.classList.toggle('deck-active', isActive);
+        section.setAttribute('aria-hidden', isActive ? 'false' : 'true');
+        section.tabIndex = -1;
+        section.inert = !isActive;
+      }
+
+      function writeHistory(index, replace) {
+        const id = sections[index].id;
+        if (!id) return;
+        const state = { showcaseSlide: index };
+        if (replace) history.replaceState(state, '', '#' + id);
+        else history.pushState(state, '', '#' + id);
+      }
+
+      function finishTransition(from, to, direction, resetScroll) {
+        from.classList.remove('deck-active', 'deck-leaving');
+        to.classList.remove('deck-entering', 'deck-from-next', 'deck-from-prev');
+        setSlideState(from, false);
+        setSlideState(to, true);
+        if (resetScroll) to.scrollTop = 0;
+        active = sections.indexOf(to);
+        main.classList.remove('deck-transition', 'deck-forward', 'deck-backward');
+        busy = false;
+        try { to.focus({ preventScroll: true }); } catch (_) { to.focus(); }
+        if (queued !== null) {
+          const pending = queued;
+          queued = null;
+          if (pending.index !== active) goTo(pending.index, pending.direction, pending.addHistory, pending.resetScroll);
+        }
+      }
+
+      function goTo(index, direction, addHistory, resetScroll) {
+        if (index < 0 || index >= sections.length) return;
+        if (busy) { queued = { index, direction, addHistory, resetScroll }; return; }
+        if (index === active) {
+          if (resetScroll) sections[active].scrollTop = 0;
+          return;
+        }
+        const from = sections[active];
+        const to = sections[index];
+        const forward = direction === 1;
+        busy = true;
+        if (addHistory) writeHistory(index, false);
+        from.classList.add('deck-leaving');
+        to.classList.add('deck-entering', forward ? 'deck-from-next' : 'deck-from-prev');
+        from.inert = true;
+        from.setAttribute('aria-hidden', 'true');
+        to.inert = false;
+        to.setAttribute('aria-hidden', 'false');
+        main.classList.add('deck-transition', forward ? 'deck-forward' : 'deck-backward');
+        if (transitionTime === 0) finishTransition(from, to, direction, resetScroll);
+        else {
+          requestAnimationFrame(() => main.classList.add('deck-animate'));
+          window.setTimeout(() => finishTransition(from, to, direction, resetScroll), transitionTime + 35);
+        }
+      }
+
+      function step(direction) {
+        goTo(active + direction, direction, true, false);
+      }
+
+      sections.forEach((section, index) => setSlideState(section, index === active));
+      document.documentElement.classList.add('slide-deck-ready');
+      if (initialHash >= 0) writeHistory(active, true);
+
+      document.addEventListener('click', (event) => {
+        const link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+        const id = link.getAttribute('href').slice(1);
+        const index = id === 'main' ? 0 : byId(id);
+        if (index < 0) return;
+        event.preventDefault();
+        goTo(index, index >= active ? 1 : -1, true, true);
+      });
+
+      window.addEventListener('popstate', () => {
+        const index = hashIndex();
+        if (index >= 0) goTo(index, index >= active ? 1 : -1, false, true);
+      });
+
+      document.addEventListener('wheel', (event) => {
+        if (event.ctrlKey) return;
+        const section = sections[active];
+        const raw = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? window.innerHeight : 1);
+        if (!raw) return;
+        const direction = raw > 0 ? 1 : -1;
+        const atTop = section.scrollTop <= 1;
+        const atBottom = section.scrollTop + section.clientHeight >= section.scrollHeight - 1;
+        const canScrollInside = direction > 0 ? !atBottom : !atTop;
+        if (!wheelLatched && !busy && canScrollInside) {
+          wheelTotal = 0;
+          return;
+        }
+        event.preventDefault();
+        clearTimeout(wheelTimer);
+        wheelTimer = window.setTimeout(() => { wheelLatched = false; wheelTotal = 0; }, 240);
+        if (busy || wheelLatched) return;
+        wheelTotal += raw;
+        if (Math.abs(wheelTotal) >= 55) {
+          wheelLatched = true;
+          wheelTotal = 0;
+          step(direction);
+        }
+      }, { passive: false });
+
+      document.addEventListener('touchstart', (event) => {
+        if (event.target.closest('a,button,input,textarea,select')) { touchStartY = null; return; }
+        if (event.touches.length === 1) touchStartY = event.touches[0].clientY;
+      }, { passive: true });
+      document.addEventListener('touchend', (event) => {
+        if (touchStartY === null || !event.changedTouches.length) return;
+        const delta = touchStartY - event.changedTouches[0].clientY;
+        touchStartY = null;
+        if (Math.abs(delta) < 55 || busy) return;
+        const section = sections[active];
+        const atTop = section.scrollTop <= 1;
+        const atBottom = section.scrollTop + section.clientHeight >= section.scrollHeight - 1;
+        if (delta > 0 && atBottom) step(1);
+        else if (delta < 0 && atTop) step(-1);
+      }, { passive: true });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.altKey || event.ctrlKey || event.metaKey) return;
+        const target = event.target;
+        const editing = target.matches('input,textarea,select,[contenteditable="true"]');
+        if (editing) return;
+        if (event.key === 'Home' || event.key === 'End') {
+          event.preventDefault();
+          const index = event.key === 'Home' ? 0 : sections.length - 1;
+          goTo(index, index >= active ? 1 : -1, true, true);
+          return;
+        }
+        const direction = ['ArrowDown', 'ArrowRight', 'PageDown'].includes(event.key) || event.key === ' ' && !target.closest('a,button') ? 1
+          : ['ArrowUp', 'ArrowLeft', 'PageUp'].includes(event.key) ? -1 : 0;
+        if (!direction) return;
+        event.preventDefault();
+        const section = sections[active];
+        const atTop = section.scrollTop <= 1;
+        const atBottom = section.scrollTop + section.clientHeight >= section.scrollHeight - 1;
+        if (direction > 0 && !atBottom) section.scrollBy({ top: Math.max(120, section.clientHeight * .72), behavior: motion.matches ? 'auto' : 'smooth' });
+        else if (direction < 0 && !atTop) section.scrollBy({ top: -Math.max(120, section.clientHeight * .72), behavior: motion.matches ? 'auto' : 'smooth' });
+        else step(direction);
+      });
+    })();
+  </script>
+</body>
+</html>
